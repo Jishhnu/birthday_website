@@ -178,6 +178,8 @@ nav b,nav a,nav #reel{white-space:nowrap}
 #letter h2{font-size:clamp(1.9rem,8vw,2.8rem)}
 #lb{text-align:left}
 #lb p.lp{font-size:1.02rem;line-height:1.75;color:#ddd7ca;margin:0 0 18px;white-space:pre-line;opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}
+#lb p.lp.lsb{font-weight:600}
+#lb p.lp .lsb{font-weight:600}
 #lb p.lp.in{opacity:1;transform:none}
 #lb p.lq{border-left:3px solid var(--red);padding:6px 0 6px 14px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.12rem;color:var(--cream)}
 #lb p.lp:first-child:first-letter{font-family:"Playfair Display",Georgia,serif;font-size:3.1rem;float:left;line-height:.9;padding:4px 8px 0 0;color:var(--red)}

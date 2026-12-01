@@ -7,8 +7,17 @@ function Paragraph({ item }) {
   const [ref, seen] = useInView(0.2);
   const quote = Boolean(item.q);
   return (
-    <p ref={ref} className={`lp ${quote ? 'lq' : ''} ${seen ? 'in' : ''}`}>
-      {item.q || item.t}
+    <p
+      ref={ref}
+      className={`lp ${quote ? 'lq' : ''} ${item.semibold ? 'lsb' : ''} ${seen ? 'in' : ''}`}
+    >
+      {item.q || (
+        <>
+          {item.t}
+          {item.bold && <span className="lsb">{item.bold}</span>}
+          {item.after}
+        </>
+      )}
     </p>
   );
 }
